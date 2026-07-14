@@ -1,4 +1,4 @@
-# Ex02 Time Table
+# BD22 Casino Game
 ## Date:
 
 ## AIM
